@@ -1,0 +1,13 @@
+Front end of software project
+1) home page				x
+2) about us 				x
+3) product page             x
+4) bulk order page          x
+5) services page			x
+6) contact us page			x
+7) login and sign in page	x
+8) order tracking page	    no
+9) cart checkout page		x
+10) faq page				x
+11) payment page            
+
